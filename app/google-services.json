@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "911167503742",
+    "project_id": "shalenammapride-6ec53",
+    "storage_bucket": "shalenammapride-6ec53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:911167503742:android:548defb4865dde680c872f",
+        "android_client_info": {
+          "package_name": "com.example.shalenammapride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbP5yjSwPypNTO_F7x86tmt7Hfff5cF8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
